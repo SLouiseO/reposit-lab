@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 本地环境及密钥
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Office 临时文件
+~$*.ppt
+~$*.pptx
+~$*.doc
+~$*.docx
+~$*.xls
+~$*.xlsx
+
+# 编辑器和系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
